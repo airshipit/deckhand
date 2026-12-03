@@ -1,6 +1,13 @@
 CHANGES
 =======
 
+* Fix substitution ordering for regex (globbing) sources
+* zuul: align with treasuremap v1.9 base, move integration jobs to OSH roles
+* Substitution globbing feature for encrypted data
+* Substitution globbing feature implementation
+* adding option to deep-copy source to avoid its modification in cases we want to do second+ layer of substitutions
+* Remove obsolete ingress templates from charts
+* Airflow 3.2.2 update
 * Upgrade Helm to v4.2.0
 * Inherit playbooks from treasuremap
 * Add extraObjects to prepare for gateway api
